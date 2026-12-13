@@ -1,14 +1,43 @@
-# Generated output folder
-outputs/
 
-# Input CCTV videos
-data/videos/*.mp4
+# Generated outputs
+outputs/
+runtime_state/
+logs/
+
+# CCTV videos
+data/videos/
+*.mp4
+*.avi
+*.mov
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.h5
+
+# Employee biometric information
+database/employee_photos/
+database/employee_gallery.pkl
+*.faiss
+*.npy
 
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyd
 
 # Virtual environments
 venv/
 yoloenv/
 .env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
