@@ -1,0 +1,9 @@
+{
+  "video": "anpr5.mp4",
+  "note": "List every distinct vehicle's plate number that actually appears in this video, once each. Watch the video once and type what you see -- no timestamps or bounding boxes needed.",
+  "plates": [
+    "DL01AB1234",
+    "HR26CD5678",
+    "MH12EF4321"
+  ]
+}

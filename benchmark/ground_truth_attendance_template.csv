@@ -1,0 +1,5 @@
+timestamp,name,event,zone
+2026-01-01 09:00:05,Ravi,attendance_arrived,
+2026-01-01 09:00:12,Ravi,attendance_active,NOZZLE_BAY_1
+2026-01-01 09:05:30,Ravi,attendance_idle,
+2026-01-01 09:20:00,Ravi,attendance_left,

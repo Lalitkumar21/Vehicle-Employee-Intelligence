@@ -1,0 +1,14 @@
+# Generated output folder
+outputs/
+
+# Input CCTV videos
+data/videos/*.mp4
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+yoloenv/
+.env

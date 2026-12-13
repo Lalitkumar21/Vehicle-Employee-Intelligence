@@ -1,0 +1,17 @@
+# Core CV / detection (already required by the original notebooks)
+ultralytics
+insightface
+opencv-python
+numpy
+easyocr
+
+# Optional but recommended: dedicated plate-OCR model (accuracy lever for ANPR)
+# fast_plate_ocr
+# fast_plate_ocr[inference_gpu]   # if you have a CUDA GPU
+
+# Benchmark (optimal bipartite matching for accuracy scoring)
+scipy
+
+# Production API / dashboard
+fastapi
+uvicorn
